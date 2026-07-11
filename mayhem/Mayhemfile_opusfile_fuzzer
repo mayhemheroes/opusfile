@@ -1,0 +1,9 @@
+project: opusfile
+target: opusfile_fuzzer
+cmds:
+  - cmd: /mayhem/opusfile_fuzzer
+    libfuzzer: true
+    dictionary: /mayhem/mayhem/opusfile_fuzzer.dict
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/opusfile_fuzzer/testsuite
